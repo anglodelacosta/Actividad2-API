@@ -1,0 +1,19 @@
+{
+  "ordenes": [
+    {
+      "id": 1,
+      "cliente": "Angelo de la costa",
+      "destino": "Santiago",
+      "fecha": "2026-06-25",
+      "estado": "Pendiente"
+    },
+    {
+      "id": 2,
+      "cliente": "Benjamin delacosta",
+      "destino": "Valparaíso",
+      "fecha": "2026-06-26",
+      "estado": "En proceso"
+    }
+  ]
+}
+
